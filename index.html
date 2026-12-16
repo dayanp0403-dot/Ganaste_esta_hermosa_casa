@@ -1,63 +1,142 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ganaste esta hermosa casa</title>
-<meta name="description" content="Conoce la presentación de esta hermosa propiedad.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101c2b">
+<title>Presentación de propiedad | Ficha demostrativa</title>
+<meta name="description" content="Ficha visual de una propiedad. Proyecto demostrativo con información y resultado ficticios.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Ganaste esta hermosa casa">
-<meta property="og:description" content="Presentación de propiedad y galería de imágenes.">
+<meta property="og:title" content="Presentación de propiedad">
+<meta property="og:description" content="Galería, características y ubicación de referencia de una propiedad.">
 <meta property="og:url" content="https://dayanp0403-dot.github.io/Ganaste_esta_hermosa_casa/">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Ganaste esta hermosa casa">
-<meta name="twitter:description" content="Presentación de propiedad y galería de imágenes.">
+<meta name="twitter:card" content="summary_large_image">
 <style>
-:root{--navy:#101d2b;--gold:#c9a86a;--cream:#f5f2eb}*{box-sizing:border-box}body{margin:0;background:var(--cream);color:#202a33;font-family:Arial,sans-serif;line-height:1.6}
-.notice{background:#fff1cf;color:#5f4a20;text-align:center;padding:9px 15px;font-size:12px;font-weight:bold}
-header{background:linear-gradient(120deg,#101d2b,#29445a);color:white;padding:18px 6%;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.brand{display:flex;align-items:center;gap:16px}.logo{width:105px;max-height:76px;object-fit:contain;background:white;border-radius:10px;padding:5px}.brand-title{font-weight:bold;letter-spacing:2px}.brand-title span{color:var(--gold)}.tag{font-size:12px;color:#dbe3e9;text-align:right}
-.hero{min-height:350px;padding:65px 7%;display:flex;align-items:center;color:white;background:linear-gradient(90deg,#0b1926e8,#0b192655),url('https://photos.zillowstatic.com/fp/71f7181660c61eeb6bb9f7d3997e467e-cc_ft_768.webp') center/cover}
-.hero>div{max-width:720px}.eyebrow{color:#e6c98c;text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:bold}h1{font:clamp(36px,6vw,60px)/1.08 Georgia,serif;margin:12px 0}.hero p{font-size:17px;max-width:600px}
-main{max-width:1120px;margin:auto;padding:38px 22px 65px}h2{font:30px Georgia,serif;color:#14283a;margin:0 0 8px}.sub{color:#68737c;margin:0 0 22px}
-.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:38px}.gallery img{width:100%;height:205px;object-fit:cover;border-radius:12px;box-shadow:0 8px 22px #1112}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.panel{background:white;padding:25px;border-radius:15px;border:1px solid #e8e1d5;box-shadow:0 7px 25px #1725360d}
-.facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0}.fact{background:#f6f4ef;border-radius:9px;padding:12px}.fact strong{display:block;font-size:21px;color:#14283a}.fact span{font-size:12px;color:#66717c}
-.map{width:100%;height:250px;border:0;border-radius:10px;margin-top:12px}.address{font-size:14px;border-top:1px solid #eee;padding-top:14px}
-.winner{margin-top:22px;padding:28px;border-radius:16px;background:linear-gradient(120deg,#14283a,#29465d);color:white;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.winner h2{color:white}.winner .eyebrow{margin-bottom:6px}.winner-data{display:flex;gap:28px;flex-wrap:wrap}.winner-data p{margin:5px 0;font-size:13px;color:#dce4e9}.winner-data strong{display:block;color:white;font-size:17px}.winning-number{font: bold 50px Georgia,serif;color:#e6c98c}
-footer{background:#0b1722;color:#c1cbd2;text-align:center;padding:22px;font-size:12px}
-@media(max-width:760px){.gallery{grid-template-columns:1fr 1fr}.gallery img{height:160px}.grid{grid-template-columns:1fr}.winner{align-items:flex-start;flex-direction:column}.tag{max-width:140px}}
-@media(max-width:430px){header{padding:15px}.logo{width:78px}.brand-title{font-size:14px}.hero{min-height:300px}.gallery img{height:130px}.panel{padding:19px}}
+:root{--navy:#101c2b;--navy2:#1b3045;--gold:#c6a66b;--gold-light:#ead9b5;--ink:#202b36;--muted:#697684;--paper:#f4f2ed;--white:#fff;--line:#e7e3da;--shadow:0 18px 50px rgba(18,31,45,.09)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}
+a{color:inherit}
+.demo-bar{background:#f2e8d4;color:#604c2d;text-align:center;padding:9px 16px;font-size:11px;font-weight:800;letter-spacing:1.3px;text-transform:uppercase}
+header{background:var(--navy);color:#fff;border-bottom:1px solid rgba(255,255,255,.09)}
+.nav{max-width:1180px;margin:auto;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:14px;min-width:0}
+.logo{width:66px;height:58px;object-fit:contain;background:#fff;border-radius:10px;padding:5px}
+.brand-name{font-size:12px;font-weight:800;letter-spacing:2.1px;line-height:1.45}
+.brand-name span{display:block;color:var(--gold);font-weight:600}
+.nav-label{font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:#c7d0d8}
+.hero{position:relative;isolation:isolate;min-height:470px;display:flex;align-items:center;color:#fff;background:url('https://photos.zillowstatic.com/fp/71f7181660c61eeb6bb9f7d3997e467e-cc_ft_768.webp') center 54%/cover no-repeat}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(8,19,30,.91) 0%,rgba(8,19,30,.72) 48%,rgba(8,19,30,.18) 100%)}
+.hero-inner{width:min(1180px,100%);margin:auto;padding:76px 24px}
+.kicker{display:inline-flex;align-items:center;gap:9px;color:var(--gold-light);font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+.kicker:before{content:"";width:28px;height:1px;background:var(--gold)}
+h1,h2,h3,p{margin-top:0}
+h1{max-width:720px;margin:17px 0 18px;font-family:Georgia,"Times New Roman",serif;font-size:clamp(42px,6vw,70px);line-height:1.04;font-weight:500;letter-spacing:-1.5px}
+.hero-copy{max-width:570px;margin:0;color:#e1e7ec;font-size:16px}
+.hero-note{margin-top:28px;display:inline-block;border:1px solid rgba(234,217,181,.48);border-radius:999px;padding:9px 15px;color:#f2e6ce;font-size:11px;letter-spacing:.6px}
+main{max-width:1180px;margin:auto;padding:66px 24px 76px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:23px}
+.section-head h2,.panel h2{font-family:Georgia,"Times New Roman",serif;font-weight:500;color:var(--navy);font-size:32px;line-height:1.2;margin:0 0 7px}
+.sub{color:var(--muted);font-size:14px;margin:0}
+.gallery{display:grid;grid-template-columns:1.45fr 1fr 1fr;grid-template-rows:190px 190px;gap:13px;margin-bottom:58px}
+.gallery figure{margin:0;overflow:hidden;border-radius:13px;background:#ddd;box-shadow:var(--shadow)}
+.gallery figure:first-child{grid-row:1/3}
+.gallery img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .55s ease}
+.gallery figure:hover img{transform:scale(1.035)}
+.content-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.panel{background:var(--white);border:1px solid var(--line);border-radius:17px;padding:30px;box-shadow:var(--shadow)}
+.panel-topline{color:#9a7b45;font-size:10px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase;margin-bottom:11px}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:11px;margin:24px 0}
+.fact{padding:17px 18px;background:#f7f6f2;border:1px solid #eeece5;border-radius:11px}
+.fact strong{display:block;color:var(--navy);font-family:Georgia,serif;font-size:27px;font-weight:500;line-height:1.2}
+.fact span{display:block;margin-top:5px;color:var(--muted);font-size:11px;letter-spacing:.3px}
+.features{margin:18px 0 23px;padding-left:19px;color:#53606c;font-size:14px}
+.features li{padding:3px 0}
+.address{border-top:1px solid var(--line);padding-top:17px;color:#596674;font-size:13px}
+.address strong{color:var(--navy)}
+.map{display:block;width:100%;height:270px;border:0;border-radius:11px;margin-top:20px;filter:saturate(.82)}
+.map-caption{font-size:11px;color:var(--muted);margin:9px 0 0}
+.winner{position:relative;overflow:hidden;margin-top:24px;padding:34px 38px;border-radius:18px;background:linear-gradient(120deg,#101c2b,#233d55);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:28px;box-shadow:0 18px 45px rgba(16,28,43,.18)}
+.winner:after{content:"";position:absolute;width:260px;height:260px;border:1px solid rgba(198,166,107,.18);border-radius:50%;right:115px;top:-145px;box-shadow:0 0 0 28px rgba(198,166,107,.035),0 0 0 58px rgba(198,166,107,.025);pointer-events:none}
+.winner-content{position:relative;z-index:1}
+.winner .panel-topline{color:var(--gold-light)}
+.winner h2{color:#fff;font-family:Georgia,serif;font-size:30px;font-weight:500;margin:0 0 17px}
+.winner-data{display:flex;gap:30px;flex-wrap:wrap}
+.winner-data p{margin:0;color:#bfcbd5;font-size:11px}
+.winner-data strong{display:block;margin-top:4px;color:#fff;font-size:15px;font-weight:650}
+.number-wrap{position:relative;z-index:1;text-align:center;min-width:130px}
+.number-wrap span{display:block;color:var(--gold-light);font-size:10px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase}
+.winning-number{font-family:Georgia,serif;font-size:58px;line-height:1.2;color:var(--gold-light);letter-spacing:3px}
+footer{background:#0b1420;color:#aeb9c4;text-align:center;padding:22px 16px;font-size:10px;letter-spacing:.6px}
+.footer-note{opacity:.72}
+@media(max-width:760px){.nav{padding:14px 18px}.nav-label{display:none}.hero{min-height:410px}.hero-inner{padding:65px 22px}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:220px 150px}.gallery figure:first-child{grid-column:1/3;grid-row:auto}.content-grid{grid-template-columns:1fr}main{padding:48px 18px 58px}.section-head{display:block}.section-head .sub{margin-top:6px}.winner{align-items:flex-start;flex-direction:column;padding:28px}.number-wrap{text-align:left}.winner:after{right:-50px}}
+@media(max-width:420px){.logo{width:55px;height:50px}.brand-name{font-size:10px}.hero{min-height:370px}h1{font-size:43px}.gallery{grid-template-rows:185px 125px;gap:9px}.panel{padding:22px}.panel h2,.section-head h2{font-size:28px}.facts{gap:8px}.fact{padding:14px}.winner-data{gap:16px}.winning-number{font-size:49px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gallery img{transition:none}}
 </style>
 </head>
 <body>
+<div class="demo-bar">Proyecto demostrativo · Contenido y resultado ficticios</div>
 <header>
- <div class="brand">
-  <img class="logo" src="https://cdn.shopify.com/s/files/1/0275/8390/5878/files/Screenshot_2021-06-21_at_12.41.50_480x480.png?v=1624275776" alt="Logotipo de referencia usado en la maqueta">
-  <div class="brand-title">PRESENTACIÓN<br><span>DE PROPIEDAD</span></div>
+ <div class="nav">
+  <div class="brand">
+   <img class="logo" src="https://cdn.shopify.com/s/files/1/0275/8390/5878/files/Screenshot_2021-06-21_at_12.41.50_480x480.png?v=1624275776" alt="Logotipo de referencia">
+   <div class="brand-name">PRESENTACIÓN<span>DE PROPIEDAD</span></div>
+  </div>
+  <div class="nav-label">Ficha visual de propiedad</div>
  </div>
- 
 </header>
-<section class="hero"><div><div class="eyebrow">Presentación especial</div><h1>¡Ganaste esta hermosa casa!</h1><p>Presentación de una propiedad dentro de una simulación ficticia.</p></div></section>
+<section class="hero">
+ <div class="hero-inner">
+  <div class="kicker">Presentación especial</div>
+  <h1>Un espacio para imaginar grandes momentos.</h1>
+  <p class="hero-copy">Conoce los espacios, detalles y ubicación de esta propiedad en una presentación visual de referencia.</p>
+  <div class="hero-note">FICHA DE PROPIEDAD · SIMULACIÓN</div>
+ </div>
+</section>
 <main>
- <h2>Galería de imágenes</h2><p class="sub">Se conservan las fotografías del archivo original del proyecto.</p>
- <div class="gallery">
-  <img src="https://photos.zillowstatic.com/fp/71f7181660c61eeb6bb9f7d3997e467e-cc_ft_768.webp" alt="Vista del jardín" loading="lazy">
-  <img src="https://photos.zillowstatic.com/fp/cb0438c5717ae678b75eee763bc29bd9-cc_ft_384.webp" alt="Fachada de la casa" loading="lazy">
-  <img src="https://photos.zillowstatic.com/fp/c811f95609c2f6a802b2ef92fdcb92b6-cc_ft_768.webp" alt="Vista lateral de la casa" loading="lazy">
-  <img src="https://photos.zillowstatic.com/fp/64f1b5eb4cc74a3116ffb2437c44418a-cc_ft_768.webp" alt="Entrada de la casa" loading="lazy">
- </div>
- <div class="grid">
-  <section class="panel"><h2>Detalles de la casa</h2><p class="sub">Características incluidas en la ficha original.</p>
-   <div class="facts"><div class="fact"><strong>5</strong><span>Habitaciones</span></div><div class="fact"><strong>3</strong><span>Baños</span></div><div class="fact"><strong>1.751</strong><span>Pies cuadrados</span></div><div class="fact"><strong>3</strong><span>Espacios de garaje</span></div></div>
-   <ul><li>Amplia sala de estar</li><li>Cocina moderna</li><li>Jardín espacioso</li></ul>
-   <div class="address"><b>Dirección:</b> 97 Pardee Avenue, Islip, NY 11751<br><b>Precio indicado en el material original:</b> $3.000,000</div>
+ <section aria-labelledby="gallery-title">
+  <div class="section-head"><div><h2 id="gallery-title">Galería de la propiedad</h2><p class="sub">Fotografías conservadas del proyecto original.</p></div></div>
+  <div class="gallery">
+   <figure><img src="https://photos.zillowstatic.com/fp/71f7181660c61eeb6bb9f7d3997e467e-cc_ft_768.webp" alt="Vista exterior de la propiedad" loading="lazy"></figure>
+   <figure><img src="https://photos.zillowstatic.com/fp/cb0438c5717ae678b75eee763bc29bd9-cc_ft_384.webp" alt="Fachada de la casa" loading="lazy"></figure>
+   <figure><img src="https://photos.zillowstatic.com/fp/c811f95609c2f6a802b2ef92fdcb92b6-cc_ft_768.webp" alt="Vista lateral de la casa" loading="lazy"></figure>
+   <figure><img src="https://photos.zillowstatic.com/fp/64f1b5eb4cc74a3116ffb2437c44418a-cc_ft_768.webp" alt="Entrada de la propiedad" loading="lazy"></figure>
+  </div>
+ </section>
+ <div class="content-grid">
+  <section class="panel">
+   <div class="panel-topline">Información de referencia</div>
+   <h2>Detalles de la casa</h2>
+   <p class="sub">Características incluidas en la ficha original del proyecto.</p>
+   <div class="facts">
+    <div class="fact"><strong>5</strong><span>Habitaciones</span></div>
+    <div class="fact"><strong>3</strong><span>Baños</span></div>
+    <div class="fact"><strong>1.751</strong><span>Pies cuadrados</span></div>
+    <div class="fact"><strong>3</strong><span>Espacios de garaje</span></div>
+   </div>
+   <ul class="features"><li>Amplia sala de estar</li><li>Cocina moderna</li><li>Jardín espacioso</li></ul>
+   <div class="address"><strong>Dirección de referencia:</strong><br>97 Pardee Avenue, Islip, NY 11751<br><strong>Precio indicado en el material original:</strong> US$3,000,000</div>
   </section>
-  <section class="panel"><h2>Ubicación en el mapa</h2><p class="sub">Mapa de referencia de la dirección.</p>
-   <iframe class="map" title="Ubicación de referencia" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.174748934992!2d-73.20469358459427!3d40.73566057932722!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c1c4d8a94e745f%3A0x4bb1047a6f387b9!2s97%20Pardee%20Ave%2C%20Islip%2C%20NY%2011751%2C%20EE.%20UU.!5e0!3m2!1ses!2s!4v1683569988001!5m2!1ses!2s" loading="lazy" allowfullscreen></iframe>
+  <section class="panel">
+   <div class="panel-topline">Cómo llegar</div>
+   <h2>Ubicación de referencia</h2>
+   <p class="sub">Consulta la dirección señalada en el mapa.</p>
+   <iframe class="map" title="Mapa de ubicación de referencia" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3021.174748934992!2d-73.20469358459427!3d40.73566057932722!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c1c4d8a94e745f%3A0x4bb1047a6f387b9!2s97%20Pardee%20Ave%2C%20Islip%2C%20NY%2011751%2C%20EE.%20UU.!5e0!3m2!1ses!2s!4v1683569988001!5m2!1ses!2s" loading="lazy" allowfullscreen></iframe>
+   <p class="map-caption">Ubicación mostrada únicamente como referencia para esta demostración.</p>
   </section>
  </div>
- <section class="winner"><div><div class="eyebrow">Feliz ganador</div><h2>¡Felicidades al ganador!</h2><div class="winner-data"><p>Nombre del ganador<strong>Sarain Ottoniel Escalante Mejía</strong></p><p>Número de móvil<strong>9432921119</strong></p></div></div><div><div class="eyebrow">Número ganador</div><div class="winning-number">3711</div></div></section>
+ <section class="winner" aria-label="Resultado ficticio de demostración">
+  <div class="winner-content">
+   <div class="panel-topline">Resultado de ejemplo · Simulación ficticia</div>
+   <h2>Ficha de ganador de demostración</h2>
+   <div class="winner-data">
+    <p>Nombre de ejemplo<strong>Sarain Ottoniel Escalante Mejía</strong></p>
+    <p>Móvil de ejemplo<strong>9432921119</strong></p>
+   </div>
+  </div>
+  <div class="number-wrap"><span>Número de ejemplo</span><div class="winning-number">3711</div></div>
+ </section>
 </main>
-<footer style="font-size:10px;color:#c1cbd2;opacity:.65;letter-spacing:.4px">SF ·</footer>
-</body></html>
+<footer><span class="footer-note">SF · Simulación ficticia</span></footer>
+</body>
+</html>
